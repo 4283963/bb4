@@ -1,0 +1,22 @@
+{
+  "go_service": {
+    "port": 8000,
+    "python_url": "http://localhost:8001"
+  },
+  "python_service": {
+    "port": 8001,
+    "go_url": "http://localhost:8000"
+  },
+  "shared": {
+    "upload_dir": "shared/uploads",
+    "report_dir": "shared/reports"
+  },
+  "analysis": {
+    "window_size": 1000,
+    "overlap": 500,
+    "risk_thresholds": {
+      "variance_high": 50.0,
+      "variance_critical": 100.0
+    }
+  }
+}
